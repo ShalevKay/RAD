@@ -1,4 +1,4 @@
-package com.rad.interview;
+package com.rad.interview.model.products;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

@@ -1,4 +1,4 @@
-package com.rad.interview.orders;
+package com.rad.interview.model.orders;
 
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;

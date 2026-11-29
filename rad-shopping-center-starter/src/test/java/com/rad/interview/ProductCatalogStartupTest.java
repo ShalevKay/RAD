@@ -3,7 +3,7 @@ package com.rad.interview;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-import com.rad.interview.orders.PurchaseOrder;
+import com.rad.interview.model.orders.PurchaseOrder;
 import jakarta.persistence.EntityManager;
 import org.apache.commons.io.IOUtils;
 import org.junit.jupiter.api.Test;
