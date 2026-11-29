@@ -1,0 +1,50 @@
+name: rad-product-operations
+
+services:
+  db:
+    image: postgres:17-alpine
+    container_name: rad-product-operations-db
+    environment:
+      POSTGRES_DB: products
+      POSTGRES_USER: products
+      POSTGRES_PASSWORD: products-local
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - product-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U products -d products"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rad-product-operations-app
+    ports:
+      - "9150:9150"
+    environment:
+      DATABASE_URL: jdbc:postgresql://db:5432/products
+      DATABASE_USERNAME: products
+      DATABASE_PASSWORD: products-local
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+  checks:
+    image: python:3.13-alpine
+    profiles: ["checks"]
+    working_dir: /tools
+    entrypoint: ["python", "check_api.py"]
+    environment:
+      API_BASE_URL: http://app:9150
+    volumes:
+      - ./tools:/tools:ro
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      app:
+        condition: service_started
+volumes:
+  product-data:

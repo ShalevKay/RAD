@@ -1,0 +1,417 @@
+{
+  "source": "https://www.rad.com/product-sitemap.xml",
+  "retrievedOn": "2026-11-17",
+  "notice": "RAD product images copied with permission of the site owner. Inventory is synthetic.",
+  "products": [
+    {
+      "sku": "RADWIN-Fiber-in-Motion",
+      "model": "RADWIN-Fiber-in-Motion",
+      "family": "Broadband Wireless",
+      "name": "RADWIN Fiber in Motion",
+      "description": "Enable continuous high-speed train connectivity with mobile broadband wireless backhaul and guaranteed bandwidth. Discover Fiber in Motion.",
+      "imageUrl": "/images/radwin-fiber-in-motion.png",
+      "productUrl": "https://www.rad.com/product/broadband-wireless/radwin-fiber-in-motion/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/04/RADWIN-Fiber-in-motion.png"
+    },
+    {
+      "sku": "SecFlow-1c-4G",
+      "model": "SecFlow-1c-4G",
+      "family": "Industrial Cellular Routers",
+      "name": "SecFlow-1c-4G Industrial LTE Cellular Router",
+      "description": "Enhance security & uptime with RAD's industrial 4G cellular router featuring VPN, firewall, & failover. Optimize SCADA communications easily.",
+      "imageUrl": "/images/secflow-1c-4g.png",
+      "productUrl": "https://www.rad.com/product/industrial-cellular-routers/industrial-lte-cellular-router/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/06/SecFlow-1c-Q1-1.png"
+    },
+    {
+      "sku": "SecFlow-1c-4Gm",
+      "model": "SecFlow-1c-4Gm",
+      "family": "Industrial Cellular Routers",
+      "name": "SecFlow-1c-4Gm Compact Industrial LTE Router",
+      "description": "Streamline IoT with RAD's compact industrial LTE cellular router that integrates with RTUs, sensors, & meters. Click for specs and use cases.",
+      "imageUrl": "/images/secflow-1c-4gm.png",
+      "productUrl": "https://www.rad.com/product/industrial-cellular-routers/secflow-1c-4gm-compact-industrial-lte-router/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/06/SecFlow-1c-Q_wo-antennas.png"
+    },
+    {
+      "sku": "SecFlow-1c-5G",
+      "model": "SecFlow-1c-5G",
+      "family": "Industrial Cellular Routers",
+      "name": "SecFlow-1c-5G Industrial 5G Router",
+      "description": "RAD's Wi-Fi 6-enabled 5G industrial cellular router with robust security and failover. Supports dual SIMs, cloud IoT, and GPS features.",
+      "imageUrl": "/images/secflow-1c-5g.png",
+      "productUrl": "https://www.rad.com/product/industrial-cellular-routers/secflow-1c-5g-industrial-5g-router/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/06/SecFlow-1c-Q3.png"
+    },
+    {
+      "sku": "SD-IoT-Hub",
+      "model": "SD-IoT-Hub",
+      "family": "IoT Gateways",
+      "name": "SD-IoT Hub Software Defined IoT",
+      "description": "RAD's software defined IoT hub ensures encrypted Layer 2/3 tunneling for secure connectivity in dynamic WAN environments. Learn how it works.",
+      "imageUrl": "/images/sd-iot-hub.png",
+      "productUrl": "https://www.rad.com/product/iot-gateways/sd-iot-hub-software-defined-iot/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/SD-IoT.png"
+    },
+    {
+      "sku": "SecFlow-1p",
+      "model": "SecFlow-1p",
+      "family": "IoT Gateways",
+      "name": "SecFlow-1p IoT LoRaWAN Gateway",
+      "description": "RAD's SecFlow-1p Ruggedized LoRaWAN gateway for IoT devices providing zero-touch provisioning & advanced security solutions. Learn more!",
+      "imageUrl": "/images/secflow-1p.png",
+      "productUrl": "https://www.rad.com/product/iot-gateways/secflow-1p-iot-lorawan-gateway/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/02/SecFlow-1p.png"
+    },
+    {
+      "sku": "SecFlow-1v",
+      "model": "SecFlow-1v",
+      "family": "IoT Gateways",
+      "name": "SecFlow-1v Industrial IoT Gateway",
+      "description": "Enhance your industrial systems with RAD's SecFlow-1v IIoT Gateway, offering unmatched Ethernet security and seamless connectivity.",
+      "imageUrl": "/images/secflow-1v.png",
+      "productUrl": "https://www.rad.com/product/iot-gateways/secflow-1v-industrial-iot-gateway/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/SecFlow-1v.png"
+    },
+    {
+      "sku": "SecurityGateway",
+      "model": "SecurityGateway",
+      "family": "IoT Gateways",
+      "name": "SecurityGateway Aggregator and Router",
+      "description": "Security Gateway VPN grants a solution for aggregating traffic from multiple IoT gateways, together with firewall & routing functionalities.",
+      "imageUrl": "/images/securitygateway.png",
+      "productUrl": "https://www.rad.com/product/iot-gateways/securitygateway-vpn-aggregator-firewall-and-router/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/SecurityGateway.png"
+    },
+    {
+      "sku": "RADview",
+      "model": "RADview",
+      "family": "Network Management",
+      "name": "RADview Network Management",
+      "description": "RAD offers a modular network service orchestration and performance monitoring portal for end to end management of Ethernet and IP services.",
+      "imageUrl": "/images/radview.png",
+      "productUrl": "https://www.rad.com/product/management/radview-network-management/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-RADview-Orchestrator.png"
+    },
+    {
+      "sku": "CESP-VM",
+      "model": "CESP-VM",
+      "family": "Multiservice Devices and Routers",
+      "name": "CESP VM Virtual TDM Engine",
+      "description": "Replace legacy hardware with RAD's CESP VM's virtual TDM engine. Supports ARM or x86 virtualization for efficient data & voice processing.",
+      "imageUrl": "/images/cesp-vm.png",
+      "productUrl": "https://www.rad.com/product/multiservice-devices-routers/cesp-vm-virtual-tdm-engine/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/CESP-VM.png"
+    },
+    {
+      "sku": "Megaplex-1",
+      "model": "Megaplex-1",
+      "family": "Multiservice Devices and Routers",
+      "name": "Megaplex-1 Multiservice Access Node",
+      "description": "Enable reliable migration with a multi service access node aiding TDM, analog, & Ethernet traffic. Megaplex-1 can serve critical networks.",
+      "imageUrl": "/images/megaplex-1.png",
+      "productUrl": "https://www.rad.com/product/multiservice-devices-routers/megaplex-1-multiservice-access/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-Megaplex-1.png"
+    },
+    {
+      "sku": "Megaplex-4",
+      "model": "Megaplex-4",
+      "family": "Multiservice Devices and Routers",
+      "name": "Megaplex-4 Multiservice Access",
+      "description": "RAD's Megaplex-4 is a multiservice access concentrator for legacy and next-generation services over fiber or copper SDH/SONET, or over PSN.",
+      "imageUrl": "/images/megaplex-4.png",
+      "productUrl": "https://www.rad.com/product/multiservice-devices-routers/megaplex-4-high-capacity-multiservice-access/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-Megaplex-4.png"
+    },
+    {
+      "sku": "OBPS",
+      "model": "OBPS",
+      "family": "Multiservice Devices and Routers",
+      "name": "Optical Bypass Switch - OBPS",
+      "description": "Protect fiber networks with an optical bypass switch that ensures automatic switching during power failure. Maintain uptime. Learn more today.",
+      "imageUrl": "/images/obps.png",
+      "productUrl": "https://www.rad.com/product/multiservice-devices-routers/optical-bypass-switch/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/04/Optical-Bypass-Switch.png"
+    },
+    {
+      "sku": "PacketLight",
+      "model": "PacketLight",
+      "family": "Multiservice Devices and Routers",
+      "name": "PacketLight WDM/OTN and Dark Fiber",
+      "description": "Optimize dark fiber infrastructure with secure WDM and OTN transport solutions, advanced wavelength utilization and deterministic latency.",
+      "imageUrl": "/images/packetlight.png",
+      "productUrl": "https://www.rad.com/product/multiservice-devices-routers/packetlight/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/04/Packetlight.png"
+    },
+    {
+      "sku": "PowerFlow-2-10G",
+      "model": "PowerFlow-2-10G",
+      "family": "Multiservice Devices and Routers",
+      "name": "Powerflow-2-10G Industrial Core Switch",
+      "description": "Ensure high-speed performance and reliability with RAD's PowerFlow-2-10G industrial core switch. Built for harsh & critical OT environments.",
+      "imageUrl": "/images/powerflow-2-10g.png",
+      "productUrl": "https://www.rad.com/product/multiservice-devices-routers/powerflow-2-10g-industrial-core-switch/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-Powerflow-2-10G-1.png"
+    },
+    {
+      "sku": "PowerFlow-2",
+      "model": "PowerFlow-2",
+      "family": "Multiservice Devices and Routers",
+      "name": "PowerFlow-2 Ethernet Switch with PoE",
+      "description": "RAD's PowerFlow-2 is an industrial-grade, ruggedized, & managed Gigabit Ethernet switch, with or without Power over Ethernet (PoE) support.",
+      "imageUrl": "/images/powerflow-2.png",
+      "productUrl": "https://www.rad.com/product/multiservice-devices-routers/powerflow-2-ethernet-switch-poe/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-Powerflow-2.png"
+    },
+    {
+      "sku": "BiDi-QSFP28-DD",
+      "model": "BiDi-QSFP28-DD",
+      "family": "Smart SFPs",
+      "name": "BiDi QSFP28 DD Adaptor",
+      "description": "RAD offers dual to single fiber solutions for high-speed, reliable networks. Explore our Bidi QSFP28 adaptors for seamless connectivity.",
+      "imageUrl": "/images/bidi-qsfp28-dd.png",
+      "productUrl": "https://www.rad.com/product/smart-sfps/bidi-qsfp28-dd-adaptor/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2024/10/large-BiDi.png"
+    },
+    {
+      "sku": "CypherPlug",
+      "model": "CypherPlug",
+      "family": "Smart SFPs",
+      "name": "CypherPlug IP Encryption SFP",
+      "description": "Protect your IP security with RAD's Cypher Plug network encryption device. Enjoy easy installation, low OpEx, & robust security. Learn more!",
+      "imageUrl": "/images/cypherplug.png",
+      "productUrl": "https://www.rad.com/product/smart-sfps/cypherplug-ip-encryption/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/Cypherplug.png"
+    },
+    {
+      "sku": "MiCLK",
+      "model": "MiCLK",
+      "family": "Smart SFPs",
+      "name": "MiCLK Grandmaster on an SFP",
+      "description": "MiCLK 1588 Grandmaster by RAD offers precise PTP and GPS timing in a compact SFP. Ideal for 5G and LTE-A deployments to support IEEE.",
+      "imageUrl": "/images/miclk.png",
+      "productUrl": "https://www.rad.com/product/smart-sfps/miclk-grandmaster-on-an-sfp/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/MiCLK.png"
+    },
+    {
+      "sku": "MiNID",
+      "model": "MiNID",
+      "family": "Smart SFPs",
+      "name": "MiNID Miniature L2/L3 Network Interface Device",
+      "description": "RAD's MiNID miniature programmable network interface device (NID) with OAM, L2/L3 PM, & network functions virtualization to enhance networks.",
+      "imageUrl": "/images/minid.png",
+      "productUrl": "https://www.rad.com/product/smart-sfps/minid-miniature-l2-l3-network-interface-device/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/MiNID.png"
+    },
+    {
+      "sku": "MiRIC-E1-T1",
+      "model": "MiRIC-E1-T1",
+      "family": "Smart SFPs",
+      "name": "MiRIC-E1/T1 Ethernet to E1/T1 SFP Bridge",
+      "description": "RAD Smart SFP Ethernet to E1/T1 remote bridges, connecting Fast Ethernet or Gigabit Ethernet LANs over framed or unframed E1 or T1 circuits.",
+      "imageUrl": "/images/miric-e1-t1.png",
+      "productUrl": "https://www.rad.com/product/smart-sfps/miric-e1-t1-ethernet-to-e1-t1-sfp-bridge/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/MiRICi-E1-T1.png"
+    },
+    {
+      "sku": "MiTOP",
+      "model": "MiTOP",
+      "family": "Smart SFPs",
+      "name": "MiTOP-E1/T1, E3/T3 TDM Pseudowire SFPs",
+      "description": "RAD's MiTOP E1/T1 and MiTOP-E3/T3 transport framed or unframed SFP E1/T1 or E3/T3 traffic, respectively, over Ethernet, IP & MPLS networks.",
+      "imageUrl": "/images/mitop.png",
+      "productUrl": "https://www.rad.com/product/smart-sfps/mitop-e1-t1-e3-t3-tdm-pseudowire-sfp/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/MiTOP-E1-T1.png"
+    },
+    {
+      "sku": "SFP-XFP-SFP-Plus",
+      "model": "SFP-XFP-SFP-Plus",
+      "family": "Smart SFPs",
+      "name": "SFP-XFP-SFP+ Transceivers",
+      "description": "RAD's SFP, XFP, and SFP+ modules simplify network planning. Upgrade to advanced transceivers with built-in DDM and MSA compliance today!",
+      "imageUrl": "/images/sfp-xfp-sfp-plus.png",
+      "productUrl": "https://www.rad.com/product/smart-sfps/sfp-xfp-sfp-transceivers/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/SfpTransceivers.png"
+    },
+    {
+      "sku": "Airmux-400",
+      "model": "Airmux-400",
+      "family": "Broadband Wireless",
+      "name": "Airmux-400/400E Point to Point Radios",
+      "description": "RAD's Airmux-400 high-capacity point to point radios combine legacy TDM with modern Ethernet. Ideal for broadband wireless deployments.",
+      "imageUrl": "/images/airmux-400.png",
+      "productUrl": "https://www.rad.com/product/broadband-wireless/airmux-400-point-to-point-radios/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-Airmux-400.png"
+    },
+    {
+      "sku": "Airmux-5000",
+      "model": "Airmux-5000",
+      "family": "Broadband Wireless",
+      "name": "Airmux 5000 Point-to-Multipoint Radios",
+      "description": "Get fast, interference-resistant broadband with RAD's Airmux-5000-point-to-multipoint wireless radios engineered for diverse environments.",
+      "imageUrl": "/images/airmux-5000.png",
+      "productUrl": "https://www.rad.com/product/broadband-wireless/airmux-5000-point-to-multipoint-radios/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-airmux-5000.png"
+    },
+    {
+      "sku": "ETS-1-1G",
+      "model": "ETS-1-1G",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETS-1-1G Ethernet Switch",
+      "description": "The ETS-1 1Gb Ethernet switch is a high-performance device, serving as network edge, aggregation, or transport switches in carrier networks.",
+      "imageUrl": "/images/ets-1-1g.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/ets-1-1g-ethernet-switch/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-ETS-1.png"
+    },
+    {
+      "sku": "ETS-1-10G",
+      "model": "ETS-1-10G",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETS-1-10G Ethernet Switch",
+      "description": "ETS-1-10G ethernet switches with high port density, green Ethernet, PoE support, and advanced security. Built for carrier edge & enterprise.",
+      "imageUrl": "/images/ets-1-10g.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/ets-1-10g-ethernet-switch/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-ETS-1-2.png"
+    },
+    {
+      "sku": "ETS-1-100G",
+      "model": "ETS-1-100G",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETS-1-100G Ethernet Switch",
+      "description": "RAD's ETS-1-100G upgrades your data center or carrier edge. This 100G Ethernet switch ensures ultra-low latency & hot-swappable reliability.",
+      "imageUrl": "/images/ets-1-100g.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/ets-1-100g-ethernet-switch/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-ETS-1-3.png"
+    },
+    {
+      "sku": "ETX-1p",
+      "model": "ETX-1p",
+      "family": "IoT Gateways",
+      "name": "ETX-1p IoT Gateway and Business Router",
+      "description": "RAD's business router supports WiFi, LoRaWAN, Docker app, and LTE in a single, compact unit. Perfect for SMBs and edge computing deployments.",
+      "imageUrl": "/images/etx-1p.png",
+      "productUrl": "https://www.rad.com/product/iot-gateways/etx-1p-business-router/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-ETX-1p.png"
+    },
+    {
+      "sku": "ETX-203AX",
+      "model": "ETX-203AX",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-203AX Carrier Ethernet Demarcation",
+      "description": "ETX-203-AX Ethernet demarcation and EAD is ideal for carriers, service providers, and wholesale operators. Download the ETX-203AX data sheet.",
+      "imageUrl": "/images/etx-203ax.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-203ax-carrier-ethernet/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2024/10/ETX-203AX-options.png"
+    },
+    {
+      "sku": "ETX-203AX-T",
+      "model": "ETX-203AX-T",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-203AX-T Ethernet over 5G/LTE",
+      "description": "Deliver Ethernet services over LTE, 5G, or broadband with the RAD ETX-203AX-T demarcation device. Ideal for rapid deployments & fiber backup.",
+      "imageUrl": "/images/etx-203ax-t.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-203ax-t-ethernet-over-5g-lte/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/ETX-203AX-T.png"
+    },
+    {
+      "sku": "ETX-205A",
+      "model": "ETX-205A",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-205A Carrier Ethernet and Timing",
+      "description": "Monitor and enforce SLA-based services with ETX-205A. Get advanced Carrier Ethernet, timing sync, & legacy traffic support for edge networks.",
+      "imageUrl": "/images/etx-205a.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/carrier-ethernet-pwe-timing/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/03/ETX-205A.png"
+    },
+    {
+      "sku": "ETX-2i-1G",
+      "model": "ETX-2i-1G",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-2i-1G MEF Ethernet Demarcation",
+      "description": "Deploy 1G Ethernet demarcation with MEF 3.0 certified EAD to deliver Carrier Ethernet services with OAM, timing, and sync. Up to 1-GbE.",
+      "imageUrl": "/images/etx-2i-1g.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-2i-1g-mef-ethernet-demarcation/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/etx-2i-1g.png"
+    },
+    {
+      "sku": "ETX-2i-B",
+      "model": "ETX-2i-B",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-2i-B Mplify Ethernet Demarcation",
+      "description": "Deploy 1G Ethernet demarcation for your SMB customers to deliver Carrier Ethernet services with OAM. Up to 1-GbE.",
+      "imageUrl": "/images/etx-2i-b.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-2i-b-mplify-ethernet-demarcation/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2026/10/ETX-2i-B.png"
+    },
+    {
+      "sku": "ETX-2i-10G",
+      "model": "ETX-2i-10G",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-2i-10G Mplify Ethernet Demarcation",
+      "description": "From multi-tenant units to 5G sites, ETX-2i-10G handles 10Gb Ethernet demarcation with full OAM & QoS. A powerful 10GbE NID for carrier edge.",
+      "imageUrl": "/images/etx-2i-10g.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-2i-10g-mef-ethernet-demarcation/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/etx-2i-10g.png"
+    },
+    {
+      "sku": "ETX-2i-100G",
+      "model": "ETX-2i-100G",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-2i-100G Mplify Carrier Ethernet Device and EAD",
+      "description": "100 GBE ETX-2i-100G carrier Ethernet EAD for network demarcation with SLA, L2 business, & wholesale at 100 Gigabit Ethernet rates.",
+      "imageUrl": "/images/etx-2i-100g.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-2i-100g-mef-carrier-ethernet-device/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/etx-2i-100g.png"
+    },
+    {
+      "sku": "ETX-2i-400G",
+      "model": "ETX-2i-400G",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-2i-400G Carrier Ethernet Demarcation and Aggregation Device",
+      "description": "ETX-2i-400G delivers 400G Carrier Ethernet connectivity for high performance AI networks and DCI. Improve latency, bandwidth, scalability.",
+      "imageUrl": "/images/etx-2i-400g.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-2i-400g-ethernet-demarcation-and-aggregation-device/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2026/02/ETX-2i_400G.png"
+    },
+    {
+      "sku": "ETX-2v",
+      "model": "ETX-2v",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "ETX-2v Open vCPE White Box Platform",
+      "description": "Discover the key features and benefits of carrier-grade white boxes that are shaping the future of network technology.",
+      "imageUrl": "/images/etx-2v.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/etx-2v-open-vcpe-white-box-platform/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2026/10/etx-2v-ca-ac-2cmb-4u_d-1.png"
+    },
+    {
+      "sku": "Airmux-4Q",
+      "model": "Airmux-4Q",
+      "family": "Broadband Wireless",
+      "name": "Airmux-4Q Fiber-Grade Fixed Wireless Access",
+      "description": "Discover RAD's FWA radio solution with up to 5Gpbs per sector, up to 40Km/25Miles coverage range, and fiber-grade reliability and SLA.",
+      "imageUrl": "/images/airmux-4q.png",
+      "productUrl": "https://www.rad.com/product/broadband-wireless/airmux-4q-fiber-grade-wireless-access/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2026/10/Airmux_4q.png"
+    },
+    {
+      "sku": "RADinsight-SD",
+      "model": "RADinsight-SD",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "RADinsight-SD for Enhanced QoE",
+      "description": "RAD Insight-SD's smart diagnostics provide the tools for network performance management & optimization. Gain end-to-end network visibility.",
+      "imageUrl": "/images/radinsight-sd.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/radinsight-sd-smart-diagnostics-enhanced-qoe/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/large-RADinsight-SD-1.png"
+    },
+    {
+      "sku": "RADinsight-TI",
+      "model": "RADinsight-TI",
+      "family": "Carrier Ethernet Access Devices and Routers",
+      "name": "RADinsightTM-TI DDoS Edge Protection",
+      "description": "Edge threat intelligence to detect and prevent volumetric DDoS attacks to protect service provider networks & enterprise assets at the edge.",
+      "imageUrl": "/images/radinsight-ti.png",
+      "productUrl": "https://www.rad.com/product/ethernet-access-devices-routers/radinsight-ti-ddos-protection/",
+      "sourceImageUrl": "https://www.rad.com/wp-content/uploads/2025/01/RADinsight-TI.png"
+    }
+  ]
+}

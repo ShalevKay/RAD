@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+  <title>RAD Shopping Center</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="RAD Shopping Center home"><span class="brand-mark">RAD</span><span>Shopping Center<small>Engineering interview sandbox</small></span></a>
+    <div class="header-actions">
+      <div class="theme-switch" role="group" aria-label="Color mode">
+        <button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
+        <button type="button" data-theme-choice="bright" aria-pressed="false">Bright</button>
+      </div>
+      <a class="cart-link" href="#shopping-cart">Cart <span id="header-cart-count">0</span></a>
+    </div>
+  </header>
+  <main>
+    <p id="theme-notice" class="notice" role="status" hidden></p>
+    <section class="panel welcome" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Real products. Your engineering.</p>
+        <h1 id="page-title">Explore. Add to cart.<br><span>Make it work.</span></h1>
+        <p class="intro">Browse RAD products, choose quantities, and send an order through your Spring Boot API.</p>
+        <span class="sandbox-badge">Interview data only - no real purchases</span>
+      </div>
+      <ol class="journey" aria-label="How this page works">
+        <li><span class="step-number">01</span><div><strong>Browse the catalog</strong><p>Choose products from the cards below.</p></div></li>
+        <li><span class="step-number">02</span><div><strong>Review your shopping cart</strong><p>Adjust quantities or remove items.</p></div></li>
+        <li><span class="step-number">03</span><div><strong>Place a sample order</strong><p>Add a customer name and submit.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="panel overview" aria-labelledby="overview-title">
+      <div class="section-heading"><div><p class="eyebrow">At a glance</p><h2 id="overview-title">Catalog overview</h2></div><span class="subtle" id="catalog-source">Waiting for your API</span></div>
+      <div class="metrics">
+        <div class="metric"><span>Products</span><strong id="metric-products">--</strong></div>
+        <div class="metric"><span>Categories</span><strong id="metric-families">--</strong></div>
+        <div class="metric"><span>Sample stock</span><strong id="metric-units">--</strong><small>synthetic units</small></div>
+      </div>
+      <p class="exercise-note"><strong>Starter status:</strong> The UI and seeded database are ready. Implement the catalog, inventory, and order APIs yourself. An empty catalog and a 404 response are expected before Stage 1 is implemented; no sample API responses are substituted.</p>
+    </section>
+
+    <div class="workspace">
+      <section class="panel catalog-panel" aria-labelledby="catalog-title">
+        <div class="section-heading"><div><p class="eyebrow">01 / Browse</p><h2 id="catalog-title">Product catalog</h2></div><span class="result-count" id="result-count" role="status">Loading...</span></div>
+        <div class="catalog-tools">
+          <label>Search products<input id="query" type="search" placeholder="Model, SKU, or keyword"></label>
+          <label>Product category<select id="family-select"><option value="">All categories</option></select></label>
+        </div>
+        <p class="subtle catalog-hint">Use "Add to cart" on a product card. Your selection appears in the shopping cart.</p>
+        <div class="product-grid" id="products" aria-busy="true"><p class="empty-state">Loading products from the API...</p></div>
+      </section>
+
+      <aside class="panel cart-panel" id="shopping-cart" aria-labelledby="cart-title" tabindex="0">
+        <fieldset id="cart-fieldset">
+          <div class="section-heading"><div><p class="eyebrow">02 / Review</p><h2 id="cart-title">Shopping cart</h2></div><span class="count-badge" id="cart-count">0</span></div>
+          <div class="cart-toolbar"><span class="subtle">Your selected products</span><button class="text-button" type="button" id="clear-cart" disabled>Clear cart</button></div>
+          <ul class="cart-lines" id="cart-lines" aria-label="Cart items"></ul>
+          <p class="cart-empty" id="cart-empty"><span aria-hidden="true">+</span><strong>Your cart is empty</strong>Add a product from the catalog to get started.</p>
+          <section class="order-summary" aria-labelledby="summary-title">
+            <h3 id="summary-title">Order summary</h3>
+            <dl><div><dt>Different products</dt><dd id="cart-distinct">0</dd></div><div><dt>Total quantity</dt><dd id="cart-total">0 units</dd></div></dl>
+            <p class="subtle">No prices or payments. Inventory is sample data.</p>
+          </section>
+          <form id="order-form" class="checkout">
+            <p class="eyebrow">03 / Checkout</p>
+            <label for="customer-name">Customer name</label>
+            <input id="customer-name" maxlength="160" placeholder="e.g. Northstar Networks" required>
+            <button id="submit-order" class="primary-button" type="submit" disabled>Place sample order</button>
+            <p class="subtle">Sends the complete cart to <code>POST /api/orders</code>.</p>
+          </form>
+        </fieldset>
+        <p id="cart-notice" class="notice" role="status" hidden></p>
+        <div id="order-message" class="order-message" role="status" hidden></div>
+      </aside>
+    </div>
+    <footer><span>RAD Shopping Center / Candidate starter</span><span>Product details and images &copy; <a href="https://www.rad.com/" target="_blank" rel="noreferrer">RAD</a>. All stock is synthetic.</span></footer>
+    <p class="sr-only" id="cart-announcement" role="status"></p>
+  </main>
+</body>
+</html>
